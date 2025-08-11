@@ -10806,44 +10806,6 @@
         "sort": 0,
         "type": "query"
       },
-      {
-        "current": {
-          "selected": true,
-          "text": "1",
-          "value": "1"
-        },
-        "hide": 0,
-        "includeAll": false,
-        "label": "Spare Nodes",
-        "multi": false,
-        "name": "sparenodesfactor",
-        "options": [
-          {
-            "selected": false,
-            "text": "0",
-            "value": "0"
-          },
-          {
-            "selected": true,
-            "text": "1",
-            "value": "1"
-          },
-          {
-            "selected": false,
-            "text": "1.5",
-            "value": "1.5"
-          },
-          {
-            "selected": false,
-            "text": "2",
-            "value": "2"
-          }
-        ],
-        "query": "0,1,1.5,2",
-        "queryValue": "",
-        "skipUrlSync": false,
-        "type": "custom"
-      }
     ]
   },
   "time": {
@@ -10853,7 +10815,7 @@
   "timepicker": {},
   "timezone": "",
   "title": "Cluster Monitoring",
-  "uid": "ozk-std-clstr-mon-norec",
-  "version": 16,
+  "uid": "cluster-dev-mon-norec",
+  "version": 16.1,
   "weekStart": ""
 }
